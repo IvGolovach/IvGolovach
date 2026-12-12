@@ -22,4 +22,4 @@
 
 - [Interstellar Archive](https://github.com/IvGolovach/interstellar-archive) — reproducible modeling for a deep-time archive mission.
 
-[Website](https://ivan.ge) · [X](https://x.com/Ivan_IntoAGI)
+[Website](https://ivan.ge) · [X](https://x.com/ivandotge)
